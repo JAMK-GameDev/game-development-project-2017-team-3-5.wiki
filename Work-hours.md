@@ -4,3 +4,8 @@
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team up|
+
+## Juha-Matti
+|Date|Time|Message|
+|:---:|:---:|:---:|
+|7.3|3h|Team gather|
