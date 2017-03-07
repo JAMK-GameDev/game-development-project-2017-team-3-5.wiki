@@ -1,31 +1,37 @@
 # To see how much time we have used on the project
 
-## Who?
+## Template?
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team up|
+|Total hours|3h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|Total hours|3h|How much time we have spent in project|
 
 ## Lookkid
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|Total hours|3h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|Total hours|3h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|Total hours|3h|How much time we have spent in project|
 
 ## Isto
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|Total hours|3h|How much time we have spent in project|
