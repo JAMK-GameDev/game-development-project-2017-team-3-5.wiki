@@ -10,6 +10,7 @@
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|12.3|3h|Scrolling up required documents, thinking a plan how to move forward with desing|
 |Total hours|3h|How much time we have spent in project|
 
 ## Lookkid
