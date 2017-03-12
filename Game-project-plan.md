@@ -5,9 +5,11 @@ Objectives for the project
 > Answer... per person
 
 Contact information list; roles in this project (see list above)
-> Answer1
+>
+Answer1
 
-> Answer2
+>
+Answer2
 
 Communication plan (this was decided during the phase 1, see above)
 > Answer....
