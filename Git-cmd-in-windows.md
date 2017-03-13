@@ -14,7 +14,9 @@ git clone https://asdsad.cdsa.com/
 cd repository
 ```
 
-##To create new functions, please make a new branch and we add the new stuff to master branch later together. Unity binaries might mix up in a weird ways so we want to avoid this.
+##New branch
+
+To create new functions, please make a new branch and we add the new stuff to master branch later together. Unity binaries might mix up in a weird ways so we want to avoid this.
 
 ```
 git checkout -b newBranch
