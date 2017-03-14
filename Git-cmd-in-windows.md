@@ -14,20 +14,20 @@ git clone https://asdsad.cdsa.com/
 cd repository
 ```
 
+##Change branch
+
+```
+git checkout master
+> You're in master branch now
+```
+
 ##New branch
 
 To create new functions, please make a new branch and we add the new stuff to master branch later together. Unity binaries might mix up in a weird ways so we want to avoid this.
 
 ```
 git checkout -b newBranch
-> You're in new branch
-```
-
-##Change branch
-
-```
-git checkout master
-> You're in master branch
+> You're in new branch, that you created from old branch
 ```
 
 ###To check your current branch
