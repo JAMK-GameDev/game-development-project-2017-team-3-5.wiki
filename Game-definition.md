@@ -8,6 +8,10 @@ Aim of the game
 > Make a playable game that people will look forward to play.
 
 Players actions in game
+* Move around area
+* Move in grids when in fights
+* When character has turn, he can choose an action
+
 > Move around area and when in fights you move in tactical positions using grid.
 Characters turns vary based on their speed, more actions for faster characters.
 When it is characters turn he can choose to move, attack, move and attack or wait.
