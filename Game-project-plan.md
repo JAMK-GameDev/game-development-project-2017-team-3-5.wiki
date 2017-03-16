@@ -7,7 +7,7 @@ Objectives for the project
 
 Contact information list; roles in this project (see list above)
 
-![Team members here](https://github.com/JAMK-GameDev/game-development-project-2017-team-3-5/wiki/Team-members)
+[Team members here](https://github.com/JAMK-GameDev/game-development-project-2017-team-3-5/wiki/Team-members)
 
 Toni H9281, game designer, programmer
 
