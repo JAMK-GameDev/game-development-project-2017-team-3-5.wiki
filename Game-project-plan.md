@@ -8,9 +8,13 @@ Objectives for the project
 Contact information list; roles in this project (see list above)
 
 Toni H9281, game designer, programmer
+
 Juha-Matti H8672, team manager
+
 Simo , programmer
+
 Lookkid, artist
+
 Isto, artist
 
 * Answer2
