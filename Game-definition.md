@@ -2,7 +2,7 @@ Name of your game
 > Fantasia Land
 
 Game idea, background story, depict its' world (=> synopsis; read instructions)
-> 3 kids travels to other world with aid of the Fantasia fairy Dess that is suppressed by its local lord. Kids group up to fight their way to the lord and defeat him. To be continued...
+> 3 kids travels to other world with aid of the Fantasia fairy Dess, that is suppressed by its local lord. Kids group up to fight their way to the lord and defeat him. To be continued...
 
 Aim of the game
 > Make a playable game that people will look forward to play.
