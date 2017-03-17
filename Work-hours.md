@@ -12,7 +12,7 @@
 |7.3|3h|Team gather|
 |12.3|3h|Scrolling up required documents, thinking a plan how to move forward with desing|
 |13.3|4h|Documents, team managing and doing something wrong :+1:|
-|14.3|7h|Working on platform tiles with simo and finished it later, did some documents|
+|14.3|4+3h|Working on platform tiles with simo and finished it later, did some documents|
 |15.3|1h|Checked unity assetstore|
 |16.3|4h|Downloaded some assets and tested them, learned the game story|
 |17.3|4h|Created paper prototype, worked on script for pitch|
