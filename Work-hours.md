@@ -5,7 +5,7 @@
 |:---:|:---:|:---:|
 |7.3|3h|Team up|
 |13.3|4h|One team scripting, other one learning unity|
-|14.3|4h|One team scripting, other one doing platform to unity|
+|14.3|6h|Timeline for work during 1st part. One team scripting, other one doing platform to unity|
 |16.3|4h|Downloaded some assets and tested them, learned the game story from toni|
 |17.3|4h|Created paper prototype, worked on script for pitch|
 |Total hours|3h|How much time we have spent in project|
@@ -16,7 +16,7 @@
 |7.3|3h|Team gather|
 |12.3|3h|Scrolling up required documents, thinking a plan how to move forward with design|
 |13.3|4h|Documents, team managing and doing something wrong :+1:|
-|14.3|4+3h|Working on platform tiles with simo and finished it later, did some documents|
+|14.3|6+3h|Working on platform tiles with simo and finished it later, did some documents|
 |15.3|1h|Checked unity assetstore|
 |16.3|4h|Downloaded some assets and tested them, learned the game story|
 |17.3|4h|Created paper prototype, worked on script for pitch|
