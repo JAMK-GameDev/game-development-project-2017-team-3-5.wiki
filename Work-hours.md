@@ -52,4 +52,5 @@
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
+|7.3 - 20.3|50h|Blendeeer maniiaa!|
 |Total hours|3h|How much time we have spent in project|
