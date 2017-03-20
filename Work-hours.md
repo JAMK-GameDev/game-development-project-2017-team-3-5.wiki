@@ -6,7 +6,7 @@
 |7.3|3h|Team up|
 |13.3|4h|One team scripting, other one learning unity|
 |14.3|6h|Timeline for work during 1st part. One team scripting, other one doing platform to unity|
-|16.3|4h|Downloaded some assets and tested them, learned the game story from toni|
+|16.3|4h|Downloaded some assets and tested them, learned the game story from Toni|
 |17.3|4h|Created paper prototype, worked on script for pitch|
 |Total hours|3h|How much time we have spent in project|
 
@@ -41,9 +41,12 @@
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
-|16.3|4h|Downloaded some assets and tested them, told the game story|
+|13.3|4h|Was finishing Synopsis, writing Game Idea|
+|14.3|6h|Creating time table, Creating concept designs/mechanics with Lookkid and assisting Simo in his work with Unity|
+|16.3|6h|Downloaded some assets and tested them, told the game story, brought out CT mechanics asset and made comments onto it|
 |17.3|4h|Created paper prototype, worked on script for pitch|
-|Total hours|11h|How much time we have spent in project|
+|20.3|2h|Writing roles (classes), for the game... To be Continued|
+|Total hours|25h|How much time we have spent in project|
 
 ## Isto
 |Date|Time|Message|
