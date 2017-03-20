@@ -1,5 +1,11 @@
 Welcome to the game-development-project-2017-team-3-5 wiki!
 
+Links
+[Game Idea](https://docs.google.com/document/d/1g3EX0IUbYn-P_xzBaR1-lZP24LPOKQLv8G8heEf2rEE)
+[Synopsis](https://docs.google.com/document/d/1URLO8HAFICZRl8FcNSc3YH5aVtUdf9SBCkN0QxiEDZk)
+[Paper Prototype](https://drive.google.com/open?id=0ByEaNyGcU8ccMEdMRlh3RUdpZHM)
+
+
 TODO list:
 * Game Project plan
 * Game definition
