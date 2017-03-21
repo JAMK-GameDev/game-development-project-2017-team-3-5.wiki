@@ -8,7 +8,8 @@
 |14.3|6h|Timeline for work during 1st part. One team scripting, other one doing platform to unity|
 |16.3|4h|Downloaded some assets and tested them, learned the game story from Toni|
 |17.3|4h|Created paper prototype, worked on script for pitch|
-|Total hours|3h|How much time we have spent in project|
+|20.3|4h|Introduced our game idea to class|
+|Total hours|25h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
@@ -20,7 +21,8 @@
 |15.3|1h|Checked unity assetstore|
 |16.3|4h|Downloaded some assets and tested them, learned the game story|
 |17.3|4h|Created paper prototype, worked on script for pitch|
-|Total hours|26h|How much time we have spent in project|
+|20.3|4h|Introduced our game idea to class|
+|Total hours|32h|How much time we have spent in project|
 
 ## Lookkid
 |Date|Time|Message|
