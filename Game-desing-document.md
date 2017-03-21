@@ -1,6 +1,6 @@
 Contains things how we have designed our document.
 
-# Consept game for pitch
+#0 Consept game for pitch
 Turn based strategy story game where there is 2 teams in every fights.
 Turns are changed based on what character on table is first ready and hits full charge time gauge and it empties based on action.
 Charge time is filled with characters own speed each loop when no one has a turn.
@@ -8,7 +8,7 @@ The fights follow the story course, discussed that moving between fights could b
 Game contains reality break attack, which is an ability that turns deadly world/board affinity to nothingness.
 It can be used when the character has taken certain amount of damage.
 
-# Information about basic game desing document...
+#1 Information about basic game desing document...
 
 This document should contain:
 * Story
@@ -23,68 +23,68 @@ A game design document may be made of text, images, diagrams, concept art, or an
 
 Although considered a requirement by many companies, a GDD has no set industry standard form. For example, developers may choose to keep the document as a word processed document, or as an online collaboration tool.
 
-# The document
+#2 The document
 
-## Structure
+##2.1 Structure
 * [Story](## Story)
 
-## Story
+##2.2 Story
 We recommend you look [Story page](https://github.com/JAMK-GameDev/game-development-project-2017-team-3-5/wiki/Story) for more about this
-## Characters
-### Main characters
-#### Children 1
+##2.3 Characters
+###2.3.1 Main characters
+####2.3.1.1 Children 1
 Name: To be desided
 Class: Hero
 Alignment: Naive and idealistic
 
-#### Children 2
+####2.3.1.2 Children 2
 Name: To be desided
 Class: Scholar
 Alignment: Pragmatisk
 
-#### Children 3
+####2.3.1.3 Children 3
 Name: To be desided
 Class: Gunslinger
 Alignment: Justice
 
-### Kingdom
-#### Lord
+###2.3.2 Kingdom
+####2.3.2.1 Lord
 Name: To be desided
 Class: Boss?
 Alignment: Evil?
 
-#### Insiquitor
+####2.3.2.2 Insiquitor
 Name: To be desided
 Class: Royalty
 Alignment: Evil?
 
-#### Duke
+####2.3.2.3 Duke
 Name: To be desided
 Class: Aristocrat
 Alignment: Evil?
 
-#### Crown prince
+####2.3.2.4 Crown prince
 Name: To be desided
 Class: High priest
 Alignment: Evil?
 
-### Regular enemies
-#### Soldiers
+###2.3.3 Regular enemies
+####2.3.3.1 Soldiers
 Name: To be desided
 Class: Crossbowman, Captain, Knight, Cavalry
 Alignment: To be desided
 
-#### Priests
+####2.3.3.2 Priests
 Name: To be desided
 Class: Priest, Mage, Healer, Alchemist(medic), Sorcerer
 Alignment: To be desided
 
-#### Rogues
+####2.3.3.3 Rogues
 Name: To be desided
 Class: Archer, Assassin, Pickpocker, Trickster
 Alignment: To be desided
 
-## Level/environment design
+##2.4 Level/environment design
 ### Scene 1: Children home
 ### Scene 2: Arrival to Fantasia
 ### Scene 3: Fight to meet the lord (Optional)
@@ -106,11 +106,11 @@ Alignment: To be desided
 ### Scene n...: More to come. It's just so hard to get it done in time...
 
 
-## Gameplay
-### Travel gameplay
+##2.5 Gameplay
+###2.5.1 Travel gameplay
 You move around, either freely in 3D space or using a map.
-### Fight gameplay
-#### Movement
+###2.5.2 Fight gameplay
+####2.5.3 Movement
 Movement happens in a table with rows and columns.
 Characters get turn when their CT fills to 100.
 CT adds up when no one has a turn.
@@ -131,12 +131,12 @@ When you select an action, you get additional selection window:
 * Reality Break
     * An ability which breaks a reality in the fight scene.
 
-## Art
-### 3D art
-### Pictures
-## Sound and Music
-### Sound effects
-### Background music
-## User Interface
-## Game Controls
+##2.6 Art
+###2.6.1 3D art
+###2.6.2 Pictures
+##2.7 Sound and Music
+###2.7.1 Sound effects
+###2.7.2 Background music
+##2.8 User Interface
+##2.9 Game Controls
 ### ARRRGH!!!
