@@ -37,7 +37,7 @@ We recommend you look [Story page](https://github.com/JAMK-GameDev/game-developm
 #### 2.3.1.1 Children 1
 Name: To be desided
 Class: Hero
-Alignment: Naive and idealistic
+Alignment: Idealist
 
 #### 2.3.1.2 Children 2
 Name: To be desided
