@@ -31,8 +31,89 @@ Although considered a requirement by many companies, a GDD has no set industry s
 ## Story
 We recommend you look [Story page](https://github.com/JAMK-GameDev/game-development-project-2017-team-3-5/wiki/Story) for more about this
 ## Characters
+### Main characters
+#### Children 1
+Name: To be desided
+Class: Hero
+Alignment: Naive and idealistic
+
+#### Children 2
+Name: To be desided
+Class: Scholar
+Alignment: Pragmatisk
+
+#### Children 3
+Name: To be desided
+Class: Gunslinger
+Alignment: Justice
+
+### Kingdom
+#### Lord
+Name: To be desided
+Class: Boss?
+Alignment: Evil?
+
+#### Insiquitor
+Name: To be desided
+Class: Royalty
+Alignment: Evil?
+
+#### Duke
+Name: To be desided
+Class: Aristocrat
+Alignment: Evil?
+
+#### Crown prince
+Name: To be desided
+Class: High priest
+Alignment: Evil?
+
+### Regular enemies
+#### Soldiers
+Name: To be desided
+Class: Crossbowman, Captain, Knight, Cavalry
+Alignment: To be desided
+
+#### Priests
+Name: To be desided
+Class: Priest, Mage, Healer, Alchemist(medic), Sorcerer
+Alignment: To be desided
+
+#### Rogues
+Name: To be desided
+Class: Archer, Assassin, Pickpocker, Trickster
+Alignment: To be desided
+
 ## Level/environment design
+### Scene 1: Children home
+### Scene 2: Arrival to Fantasia
+### Scene 3: Fight to meet the lord (Optional)
+### Scene 4: Fight against lord
+### Scene 5: Return to Earth
+### Scene 6: Return of Fantasia Fairy
+### Scene 7: Back to Fantasia
+### Scene 8: Travel to meet the Insiquitor (Optional)
+### Scene 9: Fight against Insiquitor
+### Scene 10: Return to Earth II - Speculation
+### Scene 11: Fantasia Fairy Dear's return
+### Scene 12: Village next to kingdom
+### Scene 13: Travel to meet the ministers
+### Scene 14: Split up
+### Scene 15: Party of one - Here I come Duke
+### Scene 16: Justice is served!
+### Scene 17: Party of two - Here we come Crown Prince
+### Scene 18: Meeting with the crown prince
+### Scene n...: More to come. It's just so hard to get it done in time...
+
+
 ## Gameplay
+### Travel gameplay
+### Fight gameplay
 ## Art
+### 3D art
+### Pictures
 ## Sound and Music
+### Sound effects
+### Background music
 ## User Interface, Game Controls
+### ARRRGH!!!
