@@ -140,5 +140,20 @@ When you select an action, you get additional selection window:
 ### 2.7.1 Sound effects
 ### 2.7.2 Background music
 ## 2.8 User Interface
+### 2.8.1 Character plate
+Shows:
+* Character picture
+* Character name
+* hit points / life (HP) bar
+    * Color red, regular indicator to show how healthy the character is
+* imagination points (IP) bar
+    * Color blue, regular indicator to show how much imagination power the character has.
+* reality break (RB) bar
+    * Color ---, indicator to show when the character could use a reality break. (Maybe we should just add an effect to characters? It only matters when its full.)
+* charging time (CT) bar
+    * Color green, Shows how close the character is to getting their turn.
+
 ## 2.9 Game Controls
-### ARRRGH!!!
+### 2.9.1 Basic game controls
+### 2.9.2 Movement controls
+### 2.9.3 Fight controls
