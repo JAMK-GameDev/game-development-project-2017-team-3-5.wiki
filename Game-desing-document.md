@@ -140,7 +140,7 @@ When you select an action, you get additional selection window:
 ### 2.7.1 Sound effects
 ### 2.7.2 Background music
 ## 2.8 User Interface
-### 2.8.1 Character plate
+### 2.8.1 Character plate TODO
 Shows:
 * Character picture
 * Character name
