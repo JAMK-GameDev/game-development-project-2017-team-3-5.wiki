@@ -108,12 +108,35 @@ Alignment: To be desided
 
 ## Gameplay
 ### Travel gameplay
+You move around, either freely in 3D space or using a map.
 ### Fight gameplay
+#### Movement
+Movement happens in a table with rows and columns.
+Characters get turn when their CT fills to 100.
+CT adds up when no one has a turn.
+    
+To move you select an action that character does from a list:
+* Move
+    * Allows you to move to certain position in grid, returns you back to this screen after.
+* Action
+    * Allows you to use powerful skills or items. Ends turn.
+* Wait
+    * Ends turn.
+    
+When you select an action, you get additional selection window:
+* Attack
+    * Attack with your weapon doing default damage which is amplified by attributes.
+* Ability
+    * Select an ability which you would like to use. Spends Imagination Power (IP).
+* Reality Break
+    * An ability which breaks a reality in the fight scene.
+
 ## Art
 ### 3D art
 ### Pictures
 ## Sound and Music
 ### Sound effects
 ### Background music
-## User Interface, Game Controls
+## User Interface
+## Game Controls
 ### ARRRGH!!!
