@@ -29,6 +29,7 @@ Although considered a requirement by many companies, a GDD has no set industry s
 * [Story](## Story)
 
 ## Story
+We recommend you look [Story page](https://github.com/JAMK-GameDev/game-development-project-2017-team-3-5/wiki/Story) for more about this
 ## Characters
 ## Level/environment design
 ## Gameplay
