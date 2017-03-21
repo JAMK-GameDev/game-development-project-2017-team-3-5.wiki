@@ -152,6 +152,7 @@ Shows:
     * Color ---, indicator to show when the character could use a reality break. (Maybe we should just add an effect to characters? It only matters when its full.)
 * charging time (CT) bar
     * Color green, Shows how close the character is to getting their turn.
+
 Possible usage:
 * Selected character, Target, Attack target
 
