@@ -9,7 +9,11 @@
 |16.3|4h|Downloaded some assets and tested them, learned the game story from Toni|
 |17.3|4h|Created paper prototype, worked on script for pitch|
 |20.3|4h|Introduced our game idea to class|
-|Total hours|25h|How much time we have spent in project|
+|21.3|4h|Thought about tasks we could do first...|
+|22.3|4h|Learned more about unity in class|
+|23.3|4h|Found better room to do stuff, D322B one portion seems empty|
+|24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
+|Total hours|41h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
@@ -22,7 +26,11 @@
 |16.3|4h|Downloaded some assets and tested them, learned the game story|
 |17.3|4h|Created paper prototype, worked on script for pitch|
 |20.3|4h|Introduced our game idea to class|
-|Total hours|32h|How much time we have spent in project|
+|21.3|4h|Updated wiki GDD, thought about tasks we could do...|
+|22.3|4h|Learned more about unity in class|
+|23.3|4h|Found better room to do stuff, D322B one portion seems empty|
+|24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
+|Total hours|48h|How much time we have spent in project|
 
 ## Lookkid
 |Date|Time|Message|
