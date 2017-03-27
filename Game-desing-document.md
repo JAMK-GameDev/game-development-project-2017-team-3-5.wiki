@@ -8,7 +8,7 @@ The fights follow the story course, discussed that moving between fights could b
 Game contains reality break attack, which is an ability that turns deadly world/board affinity to nothingness.
 It can be used when the character has taken certain amount of damage.
 
-The gameplay is based of Final Fantasy Tactics [Video of gameplay](https://www.youtube.com/watch?v=SQX1fbRh6XQ).
+The gameplay is based of Final Fantasy Tactics. [Video of gameplay](https://www.youtube.com/watch?v=SQX1fbRh6XQ).
 
 # 1 Information about basic game desing document...
 
