@@ -27,8 +27,8 @@ To create new functions, please make a new branch and we add the new stuff to ma
 
 ```
 git checkout -b newBranch
-> You're in new branch, that you created from old branch
 ```
+> You're in new branch, that you created from old branch
 
 ###To check your current branch
 
@@ -46,9 +46,7 @@ git commit
 It opens a text editor and you add a text of line as commit message.
 If it opens vim version, you can save the file in following procedure
 
->>    
-Press Esc    
-Write :wq
+> Press Esc    Write :wq
 
 Now your vim saves and exits vim editor.
 
