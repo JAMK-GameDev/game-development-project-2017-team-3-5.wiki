@@ -113,8 +113,8 @@ Alignment: To be desided
 
 ## 2.5 Gameplay
 ### 2.5.1 Assets added
-#### Turn based combat framework [Unity Webstore](https://www.assetstore.unity3d.com/en/#!/content/50282)
-![Picture of assetstore page](https://files.slack.com/files-tmb/T0BHWHW90-F4JT785LM-1021b1880d/img_20170315_185035_720.jpg)
+#### Turn based combat framework
+[Unity Webstore](https://www.assetstore.unity3d.com/en/#!/content/50282)
 ### 2.5.2 Travel gameplay
 You move around, either freely in 3D space or using a map.
 ### 2.5.3 Fight gameplay
