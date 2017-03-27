@@ -1,4 +1,7 @@
 # Game Mechanics:
+
+Written by Toni, Reference from [here](https://www.gamefaqs.com/ps/197339-final-fantasy-tactics/faqs/3876) and customized for our game.
+
 * Speed (Determines how many ticks the CT counter goes up, also is used in some formulas)
 
 * WP = Weapon Power (Used to calculate dmg in various dmg formulas)
