@@ -1,6 +1,11 @@
 # To load project
 
-## Download and install git cmd edition
+## Download and install git
+Either:
+* Git CMD
+    * When you commit things, it might open the commit message using Vim. You can however change the text editor.
+* Github for desktop and use Git Shell or the desktop version.
+    * NOTE: Git Shell might not work with Windows 10 currently...
 
 ## Select directory you use your project in
 ```
@@ -54,14 +59,14 @@ Now your vim saves and exits vim editor.
 ```
 git push
 ```
-Your data is in github now!
+> Your data is in github now!
 
 ## To pull new data from github, go to your github folder in git cmd
 
 ```
 git pull
-> Pulled changed data from github, conserning the current branch.
 ```
+> Pulled changed data from github, conserning the current branch.
 
 ### If you have trouble about pulling your data, reload the whole data from there using
 
