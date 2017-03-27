@@ -46,7 +46,7 @@ git commit
 It opens a text editor and you add a text of line as commit message.
 If it opens vim version, you can save the file in following procedure
 
->>
+>>    
 Press Esc    
 Write :wq
 
