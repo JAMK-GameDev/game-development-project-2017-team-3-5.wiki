@@ -18,8 +18,8 @@ cd repository
 
 ```
 git checkout master
-> You're in master branch now
 ```
+> You're in master branch now
 
 ##New branch
 
