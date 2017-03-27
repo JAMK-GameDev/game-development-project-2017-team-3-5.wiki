@@ -13,7 +13,8 @@
 |22.3|4h|Learned more about unity in class|
 |23.3|4h|Found better room to do stuff, D322B one portion seems empty|
 |24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
-|Total hours|41h|How much time we have spent in project|
+|27.3|4h|CT works fine now, Button click to move works, similar to attack|
+|Total hours|45h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
@@ -30,7 +31,8 @@
 |22.3|4h|Learned more about unity in class|
 |23.3|4h|Found better room to do stuff, D322B one portion seems empty|
 |24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
-|Total hours|48h|How much time we have spent in project|
+|27.3|4h|Did some GDD, helped with unity.|
+|Total hours|52h|How much time we have spent in project|
 
 ## Lookkid
 |Date|Time|Message|
