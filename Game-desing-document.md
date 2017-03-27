@@ -19,7 +19,8 @@ This document should contain:
 * Gameplay
 * Art
 * Sound and Music
-* User Interface, Game Controls
+* User Interface
+* Game Controls
 
 A game design document may be made of text, images, diagrams, concept art, or any applicable media to better illustrate design decisions. Some design documents may include functional prototypes or a chosen game engine for some sections of the game.
 
@@ -111,10 +112,13 @@ Alignment: To be desided
 
 
 ## 2.5 Gameplay
-### 2.5.1 Travel gameplay
+### 2.5.1 Assets added
+#### Turn based combat framework [Unity Webstore](https://www.assetstore.unity3d.com/en/#!/content/50282)
+![Picture of assetstore page](https://files.slack.com/files-tmb/T0BHWHW90-F4JT785LM-1021b1880d/img_20170315_185035_720.jpg)
+### 2.5.2 Travel gameplay
 You move around, either freely in 3D space or using a map.
-### 2.5.2 Fight gameplay
-#### 2.5.3 Movement
+### 2.5.3 Fight gameplay
+#### 2.5.3.1 Movement
 Movement happens in a table with rows and columns.
 Characters get turn when their CT fills to 100.
 CT adds up when no one has a turn.
