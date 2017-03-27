@@ -30,7 +30,7 @@ git checkout -b newBranch
 ```
 > You're in new branch, that you created from old branch
 
-###To check your current branch
+### To check your current branch
 
 ```
 git branch
