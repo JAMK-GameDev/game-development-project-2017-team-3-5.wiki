@@ -167,7 +167,7 @@ When you select an action, you get additional selection window:
 #### 2.5.4.1 Values
 Role Level 1-99?, Gives attribute points to spend, Unlocks some class skills when level (Optional)
 Hit Points 0-100, based on Vitality and class modifiers
-Imagination Power 0-max, based on Intelligence and class modifiers
+Imagination Points 0-100, based on Intelligence and class modifiers
 Reality Break 0-100, regens based on damage taken.
 Charge time 0-100, regens based on Speed.
 Reputation Points (Optional)
@@ -188,14 +188,37 @@ Units own inventory to show what items are in use.
 Purchace Ability Lisences for this unit using Reputation points
 
 ### 2.5.5 Class detail
+Class is a units role. It's abilities are achieved by leveling unit when unit has acquired certain requirements.
 #### 2.5.5.1 Attribute modifiers
 These attribute modifiers multiply the unit attributes, either make them higher or lower.
 #### 2.5.5.2 Class abilities
 List of class abilities
+Abilities have requirements that needs to be met. (Optional)
 #### 2.5.5.3 Class Reality Break skill
 Unique reality break skill that class has.
 #### 2.5.5.4 Preferred Weapon (Optional)
 Weapon that this class prefers to use
+
+### 2.5.6 Ability detail
+Ability is a skill that unit uses to deal some kind of action to other unit.
+#### 2.5.6.1 Values
+Total value, based on units different values and hence they increase or decrease.
+TicksPerSecond value, how many times the value will tick in game time seconds.
+Time value, how long the ability continues in game time seconds.
+Type. List of ability types:
+* Damage
+* Magic damage
+* Static damage, No defenses can mitigate this kind of damage
+* Heal, Increases current hitpoints closer to maximum
+* Buff, Increases attributes of unit
+* Debuff, Decreases attributes of unit
+
+Cost. List of value types consumed when an ability is used:
+* HP, it uses hit points to use.
+* IP, it uses Imagination Points to use.
+* CT, Reduces next turns CT count below expected
+
+#### 2.5.6.2 Animation cycle
 
 ## 2.6 Art
 ### 2.6.1 3D art
