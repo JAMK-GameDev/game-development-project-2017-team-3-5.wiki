@@ -106,25 +106,31 @@ Alignment: To be desided
 Appears: Scene ...
 
 ## 2.4 Level/environment design
-### Scene 1: Children home
-### Scene 2: Arrival to Fantasia
-### Scene 3: Fight to meet the lord (Optional)
-### Scene 4: Fight against lord
-### Scene 5: Return to Earth
-### Scene 6: Return of Fantasia Fairy
-### Scene 7: Back to Fantasia
-### Scene 8: Travel to meet the Insiquitor (Optional)
-### Scene 9: Fight against Insiquitor
-### Scene 10: Return to Earth II - Speculation
-### Scene 11: Fantasia Fairy Dear's return
-### Scene 12: Village next to kingdom
-### Scene 13: Travel to meet the ministers
-### Scene 14: Split up
-### Scene 15: Party of one - Here I come Duke
-### Scene 16: Justice is served!
-### Scene 17: Party of two - Here we come Crown Prince
-### Scene 18: Meeting with the crown prince
-### Scene n...: More to come. It's just so hard to get it done in time...
+### Scenes
+Scenes are saved in Assets/Scene folder in their own Scene number folder.
+When new version of the scene is made, new Scene with new number is made there.
+Make a list of object you use and list of things that could happen to make it easier to arrange what to add next.
+From 0.1 to 1.0 or 2.0 etc. 1.0 means its a release, 0.1 is a point where certain point of scene has been achived.
+
+#### Scene 1: Children home
+#### Scene 2: Arrival to Fantasia
+#### Scene 3: Fight to meet the lord (Optional)
+#### Scene 4: Fight against lord
+#### Scene 5: Return to Earth
+#### Scene 6: Return of Fantasia Fairy
+#### Scene 7: Back to Fantasia
+#### Scene 8: Travel to meet the Insiquitor (Optional)
+#### Scene 9: Fight against Insiquitor
+#### Scene 10: Return to Earth II - Speculation
+#### Scene 11: Fantasia Fairy Dear's return
+#### Scene 12: Village next to kingdom
+#### Scene 13: Travel to meet the ministers
+#### Scene 14: Split up
+#### Scene 15: Party of one - Here I come Duke
+#### Scene 16: Justice is served!
+#### Scene 17: Party of two - Here we come Crown Prince
+#### Scene 18: Meeting with the crown prince
+#### Scene n...: More to come. It's just so hard to get it done in time...
 
 
 ## 2.5 Gameplay
@@ -206,6 +212,7 @@ Weapon that this class prefers to use
 ### 2.7.2 Background music
 
 ## 2.8 User Interface
+UI could be designed in flow chart like Blizzard used in battle.net.
 ### 2.8.1 Character plate TODO
 Shows:
 * Character picture
