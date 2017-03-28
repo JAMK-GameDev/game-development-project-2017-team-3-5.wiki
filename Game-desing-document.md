@@ -41,53 +41,69 @@ We recommend you look [Story page](https://github.com/JAMK-GameDev/game-developm
 Name: To be desided
 Class: Hero
 Alignment: Idealist
+Appears: Scene 1
 
 #### 2.3.1.2 Children 2
 Name: To be desided
 Class: Scholar
 Alignment: Pragmatisk
+Appears: Scene 1
 
 #### 2.3.1.3 Children 3
 Name: To be desided
 Class: Gunslinger
 Alignment: Justice
+Appears: Scene 1
+
+#### 2.3.1.4 Fantasia Fairy
+Name: Dess
+Class: Fantasia Fairy
+Alignment: Good?
+Appears: Scene 1, 2, 5, 6, 7, 10, 11, 12 ...
 
 ### 2.3.2 Kingdom
 #### 2.3.2.1 Lord
 Name: To be desided
-Class: Boss?
+Class: Lord
 Alignment: Evil?
+Appears: Scene 4
 
 #### 2.3.2.2 Insiquitor
 Name: To be desided
-Class: Royalty
-Alignment: Evil?
+Class: Insiquitor
+Alignment: Evil? Maybe Faith?
+Appears: Scene 9
 
 #### 2.3.2.3 Duke
 Name: To be desided
 Class: Aristocrat
 Alignment: Evil?
+Appears: Scene 16
 
 #### 2.3.2.4 Crown prince
 Name: To be desided
-Class: High priest
+Class: Prince (variant of Lord)  (Optional?)
 Alignment: Evil?
+Appears: Scene 18
 
 ### 2.3.3 Regular enemies
 #### 2.3.3.1 Soldiers
 Name: To be desided
 Class: Crossbowman, Captain, Knight, Cavalry
 Alignment: To be desided
+Appears: Scene ...
 
 #### 2.3.3.2 Priests
 Name: To be desided
 Class: Priest, Mage, Healer, Alchemist(medic), Sorcerer
 Alignment: To be desided
+Appears: Scene ...
 
 #### 2.3.3.3 Rogues
 Name: To be desided
 Class: Archer, Assassin, Pickpocker, Trickster
 Alignment: To be desided
+Appears: Scene ...
 
 ## 2.4 Level/environment design
 ### Scene 1: Children home
@@ -114,8 +130,11 @@ Alignment: To be desided
 ## 2.5 Gameplay
 ### 2.5.1 Assets added
 #### Turn based combat framework [Unity Assetstore](https://www.assetstore.unity3d.com/en/#!/content/50282)
+#### Equipment asset TODO link to be added... (Optional)
+
 ### 2.5.2 Travel gameplay
 You move around, either freely in 3D space or using a map.
+
 ### 2.5.3 Fight gameplay
 #### 2.5.3.1 Movement
 Movement happens in a table with rows and columns.
@@ -155,15 +174,19 @@ These attribute modifiers multiply the unit attributes, either make them higher 
 List of class abilities
 #### 2.5.5.3 Class Reality Break skill
 Unique reality break skill that class has.
-#### 2.5.5.4 Preferred Weapon
+#### 2.5.5.4 Preferred Weapon (Optional)
 Weapon that this class prefers to use
 
 ## 2.6 Art
 ### 2.6.1 3D art
+
 ### 2.6.2 Pictures
+
 ## 2.7 Sound and Music
 ### 2.7.1 Sound effects
+
 ### 2.7.2 Background music
+
 ## 2.8 User Interface
 ### 2.8.1 Character plate TODO
 Shows:
@@ -191,6 +214,7 @@ You can open team view using T key to view team composition.
 You can open quest view with Q key to view additional information about quest.    
 You can view help screen that shows all controls while pressing H key.    
 You cannot move camera.    
+
 ### 2.9.2 Free movement controls TODO
 Move in 3D space freely. You can move with WASD or arrows keys.    
 Optional implementations:
@@ -199,6 +223,7 @@ Optional implementations:
     * Characters can break apart from group and move solo around area
     * Characters can join back to team
         * Requires to be nearby other members of group
+
 ### 2.9.3 Fight controls
 Move in 3D grid using selection to selected action. Uses only mouse.
 #### 2.9.3.1 Movement TODO
