@@ -202,9 +202,9 @@ Weapon that this class prefers to use
 ### 2.5.6 Ability detail
 Ability is a skill that unit uses to deal some kind of action to other unit.
 #### 2.5.6.1 Values
-Total value, based on units different values and hence they increase or decrease.
-TicksPerSecond value, how many times the value will tick in game time seconds.
-Time value, how long the ability continues in game time seconds.
+Total value, based on units different values and hence they increase or decrease.    
+TicksPerSecond value, how many times the value will tick in game time seconds.    
+Time value, how long the ability continues in game time seconds.    
 Type. List of ability types:
 * Damage
 * Magic damage
