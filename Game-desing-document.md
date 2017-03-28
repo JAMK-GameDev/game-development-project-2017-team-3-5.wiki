@@ -173,7 +173,7 @@ Intelligence (Optional...?
 Speed
 Free attribute points (Optional)
 #### 2.5.4.3 Inherent Class
-Unit class, explained in more detail in [2.5.5 Class detail](###Class-detail)
+Unit class, explained in more detail in [2.5.5 Class detail](#255-Class-detail)
 #### 2.5.4.4 Inherent abilities (Optional)
 Unit own set of specialized abilities, learned with Ability Lisences.
 #### 2.5.4.5 Unit inventory (Optional)
