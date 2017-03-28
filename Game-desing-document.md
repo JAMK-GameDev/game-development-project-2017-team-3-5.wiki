@@ -193,6 +193,10 @@ Weapon that this class prefers to use
 
 ## 2.6 Art
 ### 2.6.1 3D art
+#### 2.6.1.1 Template model
+##### 2.6.1.1.1 Sketch Art
+##### 2.6.1.1.2 Design Art
+##### 2.6.1.1.3 Animations
 
 ### 2.6.2 Pictures
 
