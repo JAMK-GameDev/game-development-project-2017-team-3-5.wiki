@@ -31,7 +31,7 @@ The purpose of a game design document is to unambiguously describe the game's se
 # 2 The document
 
 ## 2.1 Structure
-* [Story](## Story)
+* [Story](##Story)
 
 ## 2.2 Story
 We recommend you look [Story page](https://github.com/JAMK-GameDev/game-development-project-2017-team-3-5/wiki/Story) for more about this
@@ -158,14 +158,28 @@ When you select an action, you get additional selection window:
     * An ability which breaks a reality in the fight scene.
 
 ### 2.5.4 Unit detail
-#### 2.5.4.1 Attributes
+#### 2.5.4.1 Values
+Role Level 1-99?, Gives attribute points to spend, Unlocks some class skills when level (Optional)
+Hit Points 0-100, based on Vitality and class modifiers
+Imagination Power 0-max, based on Intelligence and class modifiers
+Reality Break 0-100, regens based on damage taken.
+Charge time 0-100, regens based on Speed.
+Reputation Points (Optional)
+Gold (Optional)
+#### 2.5.4.2 Attributes
 List of attributes that affect the combat values for unit.
-#### 2.5.4.2 Class
-Unit class, explained in 2.5.5
-#### 2.5.4.3 Inherent abilities (Optional)
-Unit own set of specialized abilities
-#### 2.5.4.4 Unit inventory (Optional)
+Vitality (Optional...?)
+Intelligence (Optional...?
+Speed
+Free attribute points (Optional)
+#### 2.5.4.3 Inherent Class
+Unit class, explained in more detail in [2.5.5 Class detail](###Class-detail)
+#### 2.5.4.4 Inherent abilities (Optional)
+Unit own set of specialized abilities, learned with Ability Lisences.
+#### 2.5.4.5 Unit inventory (Optional)
 Units own inventory to show what items are in use.
+#### 2.5.4.6 Ability Lisence Store (Optional)
+Purchace Ability Lisences for this unit using Reputation points
 
 ### 2.5.5 Class detail
 #### 2.5.5.1 Attribute modifiers
