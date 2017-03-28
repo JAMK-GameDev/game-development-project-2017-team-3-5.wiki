@@ -64,5 +64,9 @@
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
-|7.3 - 20.3|50h|Blendeeer maniiaa!|
-|Total hours|3h|How much time we have spent in project|
+|14.3|5h|Learning to use Blender|
+|15.3|3h|Trying out making some music samples for the game|
+|20.3|3h|Catching up with others in story and Unity progress wise. Also getting some inspiration advice for the music|
+|21.3|2h|More Blender practicing|
+|26.3|2h|Started doing our actual models based on Lookkid's character designs |
+|Total hours|18h|How much time we have spent in project|
