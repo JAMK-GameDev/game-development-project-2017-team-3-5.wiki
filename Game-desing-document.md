@@ -123,20 +123,40 @@ Characters get turn when their CT fills to 100.
 CT adds up when no one has a turn.
     
 To move you select an action that character does from a list:
-* Move
+* Move Done, TODO need to add to master branch
     * Allows you to move to certain position in grid, returns you back to this screen after.
-* Action
+* Action TODO
     * Allows you to use powerful skills or items. Ends turn.
-* Wait
+* Wait TODO, button
     * Ends turn.
     
 When you select an action, you get additional selection window:
-* Attack
+* Attack TODO
     * Attack with your weapon doing default damage which is amplified by attributes.
-* Ability
+* Ability TODO
     * Select an ability which you would like to use. Spends Imagination Power (IP).
-* Reality Break
+* Reality Break TODO
     * An ability which breaks a reality in the fight scene.
+
+### 2.5.4 Unit detail
+#### 2.5.4.1 Attributes
+List of attributes that affect the combat values for unit.
+#### 2.5.4.2 Class
+Unit class, explained in 2.5.5
+#### 2.5.4.3 Inherent abilities (Optional)
+Unit own set of specialized abilities
+#### 2.5.4.4 Unit inventory (Optional)
+Units own inventory to show what items are in use.
+
+### 2.5.5 Class detail
+#### 2.5.5.1 Attribute modifiers
+These attribute modifiers multiply the unit attributes, either make them higher or lower.
+#### 2.5.5.2 Class abilities
+List of class abilities
+#### 2.5.5.3 Class Reality Break skill
+Unique reality break skill that class has.
+#### 2.5.5.4 Preferred Weapon
+Weapon that this class prefers to use
 
 ## 2.6 Art
 ### 2.6.1 3D art
@@ -159,9 +179,43 @@ Shows:
     * Color green, Shows how close the character is to getting their turn.
 
 Possible usage:
-* Selected character, Target, Attack target
+* Selected character
+* Target
+* Attack target
 
 ## 2.9 Game Controls
-### 2.9.1 Basic game controls
-### 2.9.2 Movement controls
+### 2.9.1 Basic game controls TODO
+You can go to menu using Esc key.    
+You can open character screen using C key to view its information.    
+You can open team view using T key to view team composition.    
+You can open quest view with Q key to view additional information about quest.    
+You can view help screen that shows all controls while pressing H key.    
+You cannot move camera.    
+### 2.9.2 Free movement controls TODO
+Move in 3D space freely. You can move with WASD or arrows keys.    
+Optional implementations:
+* Characters can move using mouse.
+* Main characters move in group of 3
+    * Characters can break apart from group and move solo around area
+    * Characters can join back to team
+        * Requires to be nearby other members of group
 ### 2.9.3 Fight controls
+Move in 3D grid using selection to selected action. Uses only mouse.
+#### 2.9.3.1 Movement TODO
+* Select Move from menu when character has turn.
+* Choose position where to move, tiles will highlight based on it.
+* Select it and character moves there
+* Go back to menu, move selection color is faded somehow.
+#### 2.9.3.2 Action TODO
+* Select Action from menu when character has turn
+* Select Action preference from Action menu
+    * Attack (uses weapon to attack)
+    * Ability (uses somekind of ability that character has, inherent or from class)
+    * Reality Break (uses character class unique reality break skill)
+    * Back (goes back to menu before)
+* Deals dmg to enemy based on action attack calculator.
+* Animation for attack method plays
+* Damage number shows
+* Turn might end, or not and goes back to menu before.
+#### 2.9.3.3 Wait TODO
+* Skip turn, retains some Charge Time (CT) value and can return to fight a bit earlier than normally.
