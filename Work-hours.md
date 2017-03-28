@@ -14,7 +14,8 @@
 |23.3|4h|Found better room to do stuff, D322B one portion seems empty|
 |24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
 |27.3|4h|CT works fine now, Button click to move works, similar to attack|
-|Total hours|45h|How much time we have spent in project|
+|28.3|4h|Updated master branch with ct functionality. Has simple ui with move, action and wait buttons|
+|Total hours|49h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
@@ -32,7 +33,8 @@
 |23.3|4h|Found better room to do stuff, D322B one portion seems empty|
 |24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
 |27.3|4h|Did some GDD, helped with unity.|
-|Total hours|52h|How much time we have spent in project|
+|28.3|3+4h|Updated GDD during class and updated master branch|
+|Total hours|59h|How much time we have spent in project|
 
 ## Lookkid
 |Date|Time|Message|
