@@ -165,18 +165,18 @@ When you select an action, you get additional selection window:
 
 ### 2.5.4 Unit detail
 #### 2.5.4.1 Values
-Role Level 1-99?, Gives attribute points to spend, Unlocks some class skills when level (Optional)
-Hit Points 0-100, based on Vitality and class modifiers
-Imagination Points 0-100, based on Intelligence and class modifiers
-Reality Break 0-100, regens based on damage taken.
-Charge time 0-100, regens based on Speed.
-Reputation Points (Optional)
-Gold (Optional)
+Role Level 1-99?, Gives attribute points to spend, Unlocks some class skills when level (Optional)    
+Hit Points 0-100, based on Vitality and class modifiers    
+Imagination Points 0-100, based on Intelligence and class modifiers    
+Reality Break 0-100, regens based on damage taken.    
+Charge time 0-100, regens based on Speed.    
+Reputation Points (Optional)    
+Gold (Optional)    
 #### 2.5.4.2 Attributes
-List of attributes that affect the combat values for unit.
-Vitality (Optional...?)
-Intelligence (Optional...?
-Speed
+List of attributes that affect the combat values for unit.   
+Vitality (Optional...?)    
+Intelligence (Optional...?    
+Speed    
 Free attribute points (Optional)
 #### 2.5.4.3 Inherent Class
 Unit class, explained in more detail in [2.5.5 Class detail](#255-class-detail)
