@@ -112,7 +112,7 @@ When new version of the scene is made, new Scene with new number is made there.
 Make a list of object you use and list of things that could happen to make it easier to arrange what to add next.
 From 0.1 to 1.0 or 2.0 etc. 1.0 means its a release, 0.1 is a point where certain point of scene has been achived.
 
-#### Scene 1: Children home
+#### Scene 1: Childrens Roleplay Fight
 #### Scene 2: Arrival to Fantasia
 #### Scene 3: Fight to meet the lord (Optional)
 #### Scene 4: Fight against lord
