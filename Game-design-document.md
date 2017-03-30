@@ -235,7 +235,9 @@ Cost. List of value types consumed when an ability is used:
 ### 2.7.2 Background music
 
 ## 2.8 User Interface
-UI could be designed in flow chart like Blizzard used in battle.net.
+UI could be designed in flow chart like Blizzard used in battle.net.    
+Shows a list of required components for UI
+
 ### 2.8.1 Character plate TODO
 Shows:
 * Character picture
@@ -253,6 +255,78 @@ Possible usage:
 * Selected character
 * Target
 * Attack target
+
+### 2.8.1 Fight UI
+* Character Plate
+    * Character Image
+    * Character name
+    * Template Bars (HP, IP, RB, CT)
+        * Text
+        * Gauge bar
+* Action selection
+    * Action window
+        * Move (Button)
+        * Action (Button)
+        * Wait (Button)
+    * Action window2
+        * Attack (Button)
+        * Ability (Button)
+        * Reality Break (Button)
+        * Return (Button)
+* Player turn window
+    * Text shows current players turn
+* Floating Damage text
+* Floating Text for Reality Break
+* Damage window
+    * Damage text
+    * Damage background image (Optional)
+    * Damage arrow
+    * Target = Character plate
+* Ability window (Lists units current usable abilities)
+    * List template
+        * Ability name
+        * Hover element
+             * Total value
+             * Ability type
+             * Attack count
+             * Lenght of ability
+    * Select (Button)
+    * Return (Button)
+Help window
+* Lists all shortcut keys
+    * Open game menu
+    * Selected unit information
+    * Look at a list of player units
+    * Show quests
+    * You cannot turn camera view...
+
+### 2.8.2 Free move UI
+* Team view
+    * Teammates template
+        * Picture
+        * Frame, is it selected
+        * Opaque shield (Hide if character in camera view)
+* Arrow (Shows a way to next place)
+* Action text
+    * Do something to something close enough
+    * Talk to NPC's (Optional)
+
+### 2.8.3 Menus
+* Main menu
+    * Story
+    * Player vs Player
+    * Player vs AI
+    * Exit
+* Game menu
+    * Continue
+    * Help (Optional: Shows list of keys and what they do)
+    * Options (Optional)
+    * Save game
+    * Exit game
+* Options menu (Optional)
+    * Controls (Show list of controls, cant be changed)
+    * Graphics
+    * Exit
 
 ## 2.9 Game Controls
 ### 2.9.1 Basic game controls TODO
