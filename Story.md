@@ -5,7 +5,7 @@ Idea from Toni, rewritten by Juha-Matti, added some elements.
 # The game story "shortly"
 
 ## Introduction
-3 Childen, 2 boys and a girl, at the age of 12 of a family meet the Fantasia Fairy Dess.
+3 Childen, 2 boys and a girl, at the age of 12 of a family meet the Fantasia Fairy Dess after an easy roleplay fight against other group of 3 children.
 She tells the children about this amazing world, where they can use their imagination to make things right.
 How ever she is looking for them to beat an evil lord that has started to break worlds infrastructure with his evil ways and she requires help to fix it. She can't fix the world, because she isn't allowed to touch the lord. But she is allowed to bring some imaginative children with strong mind there and found these 3 with most valid
 The children obviously want to go there and help the Fantasia Fairy.
