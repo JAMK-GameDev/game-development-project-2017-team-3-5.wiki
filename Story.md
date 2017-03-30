@@ -41,6 +41,8 @@ Insiquitor is strong, he single handedly burns nearby villages and his faith in 
 
 It's been a year again, kids have grown to youngsters age of 14. Each have studied hard and they already know what the fairy would say.
 
+# Finnish version that was a bit too little detailed, because I just heard it from Toni.
+
 Tarina
 
 Lasten kannat
