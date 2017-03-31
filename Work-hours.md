@@ -49,7 +49,7 @@
 |27.3|5h|Learn unity tutorial, UI: Mockup from paper sketch to Illustrator|
 |28.3|5h|Continue Unity tutorial, UI: create 2D Asset, learn Unity UI component|
 |29.3|3h|UI: Adding UI assets in to Unity project|
-|30.3|4h|UI: Add menu and animation toggle|
+|31.3|4h|UI: Add menu and animation toggle|
 |Total hours|39h|How much time we have spent in project|
 
 ## Simo
