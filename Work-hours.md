@@ -15,7 +15,9 @@
 |24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
 |27.3|4h|CT works fine now, Button click to move works, similar to attack|
 |28.3|4h|Updated master branch with ct functionality. Has simple ui with move, action and wait buttons|
-|Total hours|49h|How much time we have spent in project|
+|30.3|4h|Created more code together|
+|31.3|4h|Added new UI, Skill system progressed forward|
+|Total hours|57h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
@@ -34,7 +36,9 @@
 |24.3|4h|Checked a lot more into this great framework for turns and found a way to do CT|
 |27.3|4h|Did some GDD, helped with unity.|
 |28.3|3+4h|Updated GDD during class and updated master branch|
-|Total hours|59h|How much time we have spent in project|
+|30.3|4h|Created more code together|
+|31.3|7h|Added new UI, Skill system progressed forward, You can almost target any cell now to attack|
+|Total hours|70h|How much time we have spent in project|
 
 ## Lookkid - Withee Poositasai
 |Date|Time|Message|
