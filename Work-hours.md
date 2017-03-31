@@ -49,7 +49,15 @@
 |7.3|3h|Team gather|
 |16.3|4h|Downloaded some assets and tested them, learned the game story|
 |17.3|4h|Created paper prototype, worked on script for pitch|
-|Total hours|11h|How much time we have spent in project|
+|20.3|2h|Studying C# in unity
+|21.3|2h|Studying C# in unity
+|23.3|5h|Own game system (maybe not used in game)
+|24.3|5h|Own game system (maybe not used in game)
+|27.3|3h|Own game system (maybe not used in game)
+|28.3|3h|Own game system (maybe not used in game)
+|30.3|5h|Studying C# and unity. Trying to learn strategy/rpg game example from internet.
+|31.3|5h|Trying to find something to program. I must ask help from teacher Paavo Nelimarkka.
+|Total hours|41h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
