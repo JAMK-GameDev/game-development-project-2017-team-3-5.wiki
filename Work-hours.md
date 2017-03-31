@@ -36,7 +36,7 @@
 |28.3|3+4h|Updated GDD during class and updated master branch|
 |Total hours|59h|How much time we have spent in project|
 
-## Lookkid
+## Lookkid - Withee Poositasai
 |Date|Time|Message|
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
@@ -49,8 +49,8 @@
 |27.3|5h|Learn unity tutorial, UI: Mockup from paper sketch to Illustrator|
 |28.3|5h|Continue Unity tutorial, UI: create 2D Asset, learn Unity UI component|
 |29.3|3h|UI: Adding UI assets in to Unity project|
-|30.3|3h|UI: Add menu and animation toggle|
-|Total hours|38h|How much time we have spent in project|
+|30.3|4h|UI: Add menu and animation toggle|
+|Total hours|39h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
