@@ -41,14 +41,16 @@
 |:---:|:---:|:---:|
 |7.3|3h|Team gather|
 |14.3|4h|Main game concept sketching|
-|16.3|1h|Paper prototype design and planning
+|16.3|1h|Paper prototype design and planning|
 |17.3|4h|Created paper prototype, worked on script for pitch|
 |19.3|1h|Editing video for paper prototype|
+|21.3|4h|Schedule Planning|
 |25.3|5h|Character design, from paper sketch to 2D graphic on FireAlpaca|
-|27.3|5h|Learn unity tutorial, UI Mockup from paper sketch to Illustrator|
-|28.3|5h|Continue Unity tutorial, create 2D UI Asset, learn Unity UI component|
-|29.3|3h|Adding UI in to Unity project|
-|Total hours|31h|How much time we have spent in project|
+|27.3|5h|Learn unity tutorial, UI: Mockup from paper sketch to Illustrator|
+|28.3|5h|Continue Unity tutorial, UI: create 2D Asset, learn Unity UI component|
+|29.3|3h|UI: Adding UI assets in to Unity project|
+|30.3|3h|UI: Add menu and animation toggle|
+|Total hours|38h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
