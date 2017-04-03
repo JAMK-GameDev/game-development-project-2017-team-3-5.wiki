@@ -94,5 +94,6 @@
 |26.3|2h|Started doing our actual models based on Lookkid's character designs |
 |28.3|2h|Unity and Blender researching|
 |29.3|2h|3D modeling|
-|20.3|2h|3D modeling, riggind the model|
-|Total hours|22h|How much time we have spent in project|
+|30.3|2h|3D modeling, rigging the model|
+|31.3|1h|More rigging of the model|
+|Total hours|25h|How much time we have spent in project|
