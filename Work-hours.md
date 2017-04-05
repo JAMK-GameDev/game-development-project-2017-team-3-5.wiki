@@ -55,8 +55,9 @@
 |29.3|3h|UI: Adding UI assets in to Unity project|
 |31.3|4h|UI: Add menu and animation toggle|
 |1.4|2h|Learning Basic Blender|
-|4.4|4h|Learn to create 3D model with Blender Tutorial| 
-|Total hours|45h|How much time we have spent in project|
+|4.4|5h|Learn to create 3D model with Blender Tutorial|
+|5.4|4h|Continue Blender Tutorial, 3D Asset: Start equipment modeling|
+|Total hours|50h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
