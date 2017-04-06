@@ -73,7 +73,10 @@
 |28.3|3h|Own game system (maybe not used in game)
 |30.3|5h|Studying C# and unity. Trying to learn strategy/rpg game example from internet.
 |31.3|5h|Trying to find something to program. I must ask help from teacher Paavo Nelimarkka.
-|Total hours|41h|How much time we have spent in project|
+|3.4|2h|Paavo Nelimarkka helped me to find something to do.
+|4.4|3h|I do chart from our game. It contains attributes and methods.
+|6.4|5h|I made archer character shooting program test code.
+|Total hours|51h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
