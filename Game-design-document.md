@@ -170,6 +170,7 @@ Hit Points 0-100, based on Vitality and class modifiers
 Imagination Points 0-100, based on Intelligence and class modifiers    
 Reality Break 0-100, regens based on damage taken.    
 Charge time 0-100, regens based on Speed.    
+Face, shows numerical value which way unit is facing 1 North, 2 Eeast, 3 South, 4 West. Updates when attacking or moving.
 Reputation Points (Optional)    
 Gold (Optional)    
 #### 2.5.4.2 Attributes
