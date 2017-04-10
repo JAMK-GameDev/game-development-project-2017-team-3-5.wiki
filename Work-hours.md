@@ -97,9 +97,12 @@
 |15.3|3h|Trying out making some music samples for the game|
 |20.3|3h|Catching up with others in story and Unity progress wise. Also getting some inspiration advice for the music|
 |21.3|2h|More Blender practicing|
-|26.3|2h|Started doing our actual models based on Lookkid's character designs |
+|26.3|2h|Started doing our actual models based on Lookkid's character designs|
 |28.3|2h|Unity and Blender researching|
 |29.3|2h|3D modeling|
 |30.3|2h|3D modeling, rigging the model|
 |31.3|1h|More rigging of the model|
-|Total hours|25h|How much time we have spent in project|
+|3.4|3h|Planning the sound design and music|
+|4.4|2h|Remodeling some of the character base model|
+|9.4|6h|More rigging, modeling hair and armor|
+|Total hours|36h|How much time we have spent in project|
