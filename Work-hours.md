@@ -56,8 +56,11 @@
 |31.3|4h|UI: Add menu and animation toggle|
 |1.4|2h|Learning Basic Blender|
 |4.4|5h|Learn to create 3D model with Blender Tutorial|
-|5.4|4h|Continue Blender Tutorial, 3D Asset: Start equipment modeling|
-|Total hours|50h|How much time we have spent in project|
+|5.4|4h|Continue Blender Tutorial, 3D-Asset: Equipment modeling (Sword)|
+|7.4|1h|3D-Asset: Equipment modeling (Shield)|
+|8.4|1h|3D-Asset: Equipment modeling (Staff)|
+|9.4|1h|3D-Asset: Equipment modeling (Archery)|
+|Total hours|53h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
