@@ -79,7 +79,9 @@
 |3.4|2h|Paavo Nelimarkka helped me to find something to do.
 |4.4|3h|I do chart from our game. It contains attributes and methods.
 |6.4|5h|I made archer character shooting program test code.
-|Total hours|51h|How much time we have spent in project|
+|10.4|5h|We put shooting part to our game.
+|11.4|5h|I tested shooting part in game and did some scenes.
+|Total hours|60h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
