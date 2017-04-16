@@ -60,7 +60,11 @@
 |7.4|1h|3D-Asset: Equipment modeling (Shield)|
 |8.4|1h|3D-Asset: Equipment modeling (Staff)|
 |9.4|1h|3D-Asset: Equipment modeling (Archery)|
-|Total hours|53h|How much time we have spent in project|
+|10.4|2h|Blender characters tutorial|
+|11.4|4h|3D Character: Modeling + Basic Texturing|
+|14.4|3h|3D Character: Rigging|
+|16.4|1h|3D Character: Rigging|
+|Total hours|63h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
