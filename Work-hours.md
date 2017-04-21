@@ -97,8 +97,26 @@
 |14.3|6h|Creating time table, Creating concept designs/mechanics with Lookkid and assisting Simo in his work with Unity|
 |16.3|6h|Downloaded some assets and tested them, told the game story, brought out CT mechanics asset and made comments onto it|
 |17.3|4h|Created paper prototype, worked on script for pitch|
-|20.3|2h|Writing roles (classes), for the game... To be Continued|
-|Total hours|25h|How much time we have spent in project|
+|20.3|6h|Writing roles (classes), for the game. Started doing CT|
+|21.3|7h|Continued doing CT|
+|23.3|6h|Got CT partly working (just to get the turn started using CT)|
+|24.3|5h|Got CT work on all units|
+|27.3|7h|Attack and move works with CT|
+|28.3|7h|Started making skills|
+|30.3|6h|Got attack skill working|
+|31.3|5h|started working on aoe and cell targeting for attacks|
+|3.4|7h|continued AOE|
+|4.4|7h|finished AOE also gave Simo a task to do directional comparison|
+|6.4|5h|Looked into how I would the directional block|
+|7.4|5h|Was implementing IP and RB mechanics|
+|10.4|7h|Finished IP and RBG|
+|11.4|7h|Did the non-directional evasion|
+|18.4|7h|finished evasion and directional block alltogether and fixed hp overflow from heals|
+|20.4|4h|Working with the team on what still needs to be done and fixed a bug involving move and act|
+|21.4|?|Created paper prototype, worked on script for pitch|
+|Total hours|117h|How much time I have spent in project|
+
+
 
 ## Isto
 |Date|Time|Message|
