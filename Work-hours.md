@@ -85,7 +85,9 @@
 |6.4|5h|I made archer character shooting program test code.
 |10.4|5h|We put shooting part to our game.
 |11.4|5h|I tested shooting part in game and did some scenes.
-|Total hours|60h|How much time we have spent in project|
+|17.4|3h|Fixing character turning.
+|18.4|3h|Fixing character turning.
+|Total hours|66h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
