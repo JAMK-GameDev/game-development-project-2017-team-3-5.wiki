@@ -113,8 +113,8 @@
 |11.4|7h|Did the non-directional evasion|
 |18.4|7h|finished evasion and directional block alltogether and fixed hp overflow from heals|
 |20.4|4h|Working with the team on what still needs to be done and fixed a bug involving move and act|
-|21.4|?|Created paper prototype, worked on script for pitch|
-|Total hours|117h|How much time I have spent in project|
+|21.4|4h|Created paper prototype, worked on script for pitch|
+|Total hours|121h|How much time I have spent in project|
 
 
 
