@@ -64,7 +64,11 @@
 |11.4|4h|3D Character: Modeling + Basic Texturing|
 |14.4|3h|3D Character: Rigging|
 |16.4|1h|3D Character: Rigging|
-|Total hours|63h|How much time we have spent in project|
+|17.4|1h|3D Character: Animating|
+|18.4|6h|3D Character: Animating + Integrating with Unity|
+|19.4|3h|3D Character: Integrating with Unity|
+
+|Total hours|73h|How much time we have spent in project|
 
 ## Simo
 |Date|Time|Message|
