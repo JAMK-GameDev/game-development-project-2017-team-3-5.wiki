@@ -94,7 +94,7 @@
 |20.4|3h|Repeating different kind of things.
 |21.4|3h|Repeating different kind of things.
 |24.4|6h|Following end of project.
-|Total hours|78h|How much time we have spent in project|
+|Total hours|79h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
