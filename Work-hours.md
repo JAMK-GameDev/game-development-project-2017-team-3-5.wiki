@@ -145,4 +145,5 @@
 |18.4|4h|Music making|
 |22.4|4h|Music making and a bit 3D modeling|
 |23.4|10h|Music making and mixing|
-|Total hours|58h|How much time we have spent in project|
+|24.4|3h|Finishing a music track and made it loopable for the game|
+|Total hours|61h|How much time we have spent in project|
