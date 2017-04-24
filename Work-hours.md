@@ -138,4 +138,8 @@
 |3.4|3h|Planning the sound design and music|
 |4.4|2h|Remodeling some of the character base model|
 |9.4|6h|More rigging, modeling hair and armor|
-|Total hours|36h|How much time we have spent in project|
+|11.4|4h|More character modeling|
+|18.4|4h|Music making|
+|22.4|4h|Music making and a bit 3D modeling|
+|23.4|10h|Music making and mixing|
+|Total hours|58h|How much time we have spent in project|
