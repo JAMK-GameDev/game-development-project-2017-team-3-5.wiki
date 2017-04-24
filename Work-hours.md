@@ -91,7 +91,10 @@
 |11.4|5h|I tested shooting part in game and did some scenes.
 |17.4|3h|Fixing character turning.
 |18.4|3h|Fixing character turning.
-|Total hours|66h|How much time we have spent in project|
+|20.4|3h|Repeating different kind of things.
+|21.4|3h|Repeating different kind of things.
+|24.4|6h|Following end of project.
+|Total hours|78h|How much time we have spent in project|
 
 ## Toni
 |Date|Time|Message|
