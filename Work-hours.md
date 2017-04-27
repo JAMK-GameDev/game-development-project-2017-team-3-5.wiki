@@ -52,7 +52,6 @@
 |28.3|3+4h|Updated GDD during class and updated master branch|
 |30.3|4h|Created more code together|
 |31.3|7h|Added new UI, Skill system progressed forward, You can almost target any cell now to attack|
-
 |3.4|2h|Game sound and music lecture at D330 after tyni so we didn't get much done this day|
 |4.4|4h|Progress|
 |6.4|4h|Progress, got some uml about asset and our project|
