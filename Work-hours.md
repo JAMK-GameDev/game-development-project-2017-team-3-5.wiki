@@ -17,7 +17,21 @@
 |28.3|4h|Updated master branch with ct functionality. Has simple ui with move, action and wait buttons|
 |30.3|4h|Created more code together|
 |31.3|4h|Added new UI, Skill system progressed forward|
-|Total hours|57h|How much time we have spent in project|
+|3.4|2h|Game sound and music lecture at D330 after tyni so we didn't get much done this day|
+|4.4|4h|AOE dmg works on game|
+|6.4|4h|Progress, got some uml about asset and our project|
+|7.4|4h|Got some abilitys to our game|
+|10.4|4h|added fancier UI to game, Characters have a turn to different directions now|
+|11.4|4h|Implemented chance to hit|
+|13.4|x|No Team leader, no idea? Break!|
+|14.4|x|No Team leader, no idea? Break!|
+|17.4|4h|Progress|
+|18.4|4h|Units can evade now, Current unit bars should work a little|
+|20.4|4h|Units turn to face the enemy now, more tactical position and backstabbing possible|
+|21.4|4h|Units can have model now, animation trigger in progress|
+|23.4|3h|More animations|
+|24.4|2h|Grid is scalable, cast and attack animation triggers in unit now, units have new values and should work correctly, Music added|
+|Total hours|100h|How much time we have spent in project|
 
 ## Juha-Matti
 |Date|Time|Message|
@@ -38,7 +52,21 @@
 |28.3|3+4h|Updated GDD during class and updated master branch|
 |30.3|4h|Created more code together|
 |31.3|7h|Added new UI, Skill system progressed forward, You can almost target any cell now to attack|
-|Total hours|70h|How much time we have spent in project|
+
+|3.4|2h|Game sound and music lecture at D330 after tyni so we didn't get much done this day|
+|4.4|4h|Progress|
+|6.4|4h|Progress, got some uml about asset and our project|
+|7.4|4h|Got some abilitys to our game|
+|10.4|4h|added fancier UI to game, Characters have a turn to different directions now|
+|11.4|4h|Progress|
+|17.4|4h|Progress|
+|18.4|6h|Current units bars should work a little|
+|20.4|6h|Units turn to face the enemy now, more tactical position and backstabbing possible|
+|21.4|4h|Units can have model now, animation trigger in progress|
+|23.4|8h|More animations|
+|24.4|10h|Grid is scalable, cast and attack animation triggers in unit now, units have new values and should work correctly, Music added, fixed the bars|
+|25.4|3h|Some morning adjustments like colors to heroes, made video, modified presentation, ready to show our game|
+|Total hours|133h|How much time we have spent in project|
 
 ## Lookkid - Withee Poositasai
 |Date|Time|Message|
