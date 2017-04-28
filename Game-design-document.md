@@ -148,19 +148,19 @@ Characters get turn when their CT fills to 100.
 CT adds up when no one has a turn.
     
 To move you select an action that character does from a list:
-* Move Done, TODO need to add to master branch
+* Move
     * Allows you to move to certain position in grid, returns you back to this screen after.
-* Action TODO
+* Action
     * Allows you to use powerful skills or items. Ends turn.
-* Wait TODO, button
+* Wait
     * Ends turn.
     
 When you select an action, you get additional selection window:
-* Attack TODO
+* Attack
     * Attack with your weapon doing default damage which is amplified by attributes.
-* Ability TODO
+* Ability
     * Select an ability which you would like to use. Spends Imagination Power (IP).
-* Reality Break TODO
+* Reality Break
     * An ability which breaks a reality in the fight scene.
 
 ### 2.5.4 Unit detail
@@ -239,7 +239,7 @@ Cost. List of value types consumed when an ability is used:
 UI could be designed in flow chart like Blizzard used in battle.net.    
 Shows a list of required components for UI
 
-### 2.8.1 Character plate TODO
+### 2.8.1 Character plate
 Shows:
 * Character picture
 * Character name
@@ -276,9 +276,9 @@ Possible usage:
         * Return (Button)
 * Player turn window
     * Text shows current players turn
-* Floating Damage text
-* Floating Text for Reality Break
-* Damage window
+* Floating Damage text TODO
+* Floating Text for Reality Break TODO
+* Damage window TODO
     * Damage text
     * Damage background image (Optional)
     * Damage arrow
@@ -293,7 +293,7 @@ Possible usage:
              * Lenght of ability
     * Select (Button)
     * Return (Button)
-Help window
+Help window TODO
 * Lists all shortcut keys
     * Open game menu
     * Selected unit information
@@ -302,7 +302,7 @@ Help window
     * You cannot turn camera view...
 
 ### 2.8.2 Free move UI
-* Team view
+* Team view TODO
     * Teammates template
         * Picture
         * Frame, is it selected
@@ -312,7 +312,7 @@ Help window
     * Do something to something close enough
     * Talk to NPC's (Optional)
 
-### 2.8.3 Menus
+### 2.8.3 Menus TODO
 * Main menu
     * Story
     * Player vs Player
@@ -349,12 +349,12 @@ Optional implementations:
 
 ### 2.9.3 Fight controls
 Move in 3D grid using selection to selected action. Uses only mouse.
-#### 2.9.3.1 Movement TODO
+#### 2.9.3.1 Movement
 * Select Move from menu when character has turn.
 * Choose position where to move, tiles will highlight based on it.
 * Select it and character moves there
 * Go back to menu, move selection color is faded somehow.
-#### 2.9.3.2 Action TODO
+#### 2.9.3.2 Action
 * Select Action from menu when character has turn
 * Select Action preference from Action menu
     * Attack (uses weapon to attack)
@@ -365,5 +365,5 @@ Move in 3D grid using selection to selected action. Uses only mouse.
 * Animation for attack method plays
 * Damage number shows
 * Turn might end, or not and goes back to menu before.
-#### 2.9.3.3 Wait TODO
+#### 2.9.3.3 Wait
 * Skip turn, retains some Charge Time (CT) value and can return to fight a bit earlier than normally.
