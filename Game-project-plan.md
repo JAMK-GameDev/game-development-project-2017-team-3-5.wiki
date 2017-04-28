@@ -2,7 +2,7 @@ Name of your project
 > Project Dess
 
 Objectives for the project
-> Answer... per person if have some...?
+> Answer... per person if have some...? Didn't have...
 * Create working game that people will play for fun
 
 Contact information list; roles in this project (see list above)
