@@ -367,3 +367,7 @@ Move in 3D grid using selection to selected action. Uses only mouse.
 * Turn might end, or not and goes back to menu before.
 #### 2.9.3.3 Wait
 * Skip turn, retains some Charge Time (CT) value and can return to fight a bit earlier than normally.
+
+## 2.10 To be implemented in future
+* Long range weapons hit in straight line, hit the first target in it and vanishes after dealing damage. If no one there, it continues until it goes out of grid and vanishes.
+* Make 3D moving possible in grid, currently it is moving in 2D dimension and while trying to implement this by moving object, the unit goes to its normal position and goes through the object.
