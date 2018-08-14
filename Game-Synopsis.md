@@ -2,7 +2,7 @@
 
 Written by Toni
 
-^^Juha-Matti trying to thow me under the boss, as he was supposed to write method section -_-
+^^Juha-Matti trying to throw me under the boss, as he was supposed to write method section -_-
 
 ## Fantasia Land
 
